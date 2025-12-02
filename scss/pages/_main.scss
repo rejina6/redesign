@@ -1,0 +1,15 @@
+.banner-section{
+    .carousel-item{
+        img{
+            height: 80vh;
+        }
+        .carousel-caption{
+            right:10% ;
+            text-align: end;
+            bottom: 50%;
+            transform: translateY(50%);
+            left: initial;
+            width: 44%;
+        }
+    }
+}
